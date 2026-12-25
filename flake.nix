@@ -2,6 +2,7 @@
   description = "Nix utility functions to configure base16 themes";
 
   inputs = {
+    nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
     fromYaml = {
       url = "github:SenchoPens/fromYaml";
       flake = false;
